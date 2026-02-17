@@ -1,0 +1,97 @@
+*{
+    div{
+        border:2px solid black;
+        font-family: Arial,sans-serif;
+    }
+}
+.main{
+    max-width:700px;
+    height: 100%;
+    display:flex;
+    flex-direction: column;
+   /* align-items: center;*/
+    padding:10px;
+    border-width: 10px;
+}
+.top{
+    flex: 1;
+    background-color: goldenrod;
+    text-align: center;
+    border: none;
+    color: white;
+    justify-items: center;
+}
+.middle1{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(128, 128, 128, 0.872);
+    text-align: center;
+    gap: 10px;
+    border: none;
+    justify-content: space-between;
+    padding: 10px;
+    font-weight: bold;
+}
+.m1{
+    flex: 1;
+    background-color: white;
+}
+.m2{
+    flex: 1;
+    background-color: white;
+}
+.m3{
+    flex: 1;
+    background-color: white;
+}
+.m4{
+    flex: 1;
+    background-color: white;
+}
+.m5{
+    flex: 1;
+    background-color: white;
+}
+.middle2{
+    flex: 5;
+    display:flex;
+    justify-content: space-between;
+    background-color: rgba(128, 128, 128, 0.872);
+    text-align: center;
+    border-bottom-color: black;
+    border-bottom-width: 10px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    padding: 10px;
+    gap: 20px;
+    .m6{
+    flex: 1.5;
+    background-color: white;
+    padding: 10px;
+    border: none;
+    
+}
+.m7{
+    flex: 2;
+    background-color: white;
+    padding: 10px;
+    border: none;
+}
+.m8 {
+    flex: 3;
+    background-color: white;
+    padding: 10px;
+    border: none;
+}
+
+}
+.bottom{
+    flex:1;
+    background-color: goldenrod;
+    text-align: center;
+    border: none;
+    color: white;
+    border-width: 10px;
+}

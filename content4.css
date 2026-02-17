@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+div {
+  text-align: center;
+  font-family: Arial,sans-serif;
+  
+}
+
+.main {
+  max-width: 100%;
+  height: 30vh;
+  display: flex;
+  gap: 40px;
+}
+
+.left{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin: 5px;
+  
+}
+.lt{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-radius: 4%;
+  border: 1px solid black;
+}
+.lt1{
+  flex: 0.5;
+    text-align: left;
+}
+.lt2{
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+}
+.l1{
+  
+  border-radius: 4%;
+  border: 1px solid black;
+}
+.lt3{
+  flex: 0.5;
+  display: flex;
+  text-align: center;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+.l1-1{
+  flex: 1;
+}
+.lb{
+  flex: 1;
+ display: flex;
+ flex-direction: column;
+ border-radius: 4%;
+ border: 1px solid black;
+}
+.lb1{
+  flex: 0.5;
+}
+.lb2{
+  flex: 1;
+  display: flex;
+}
+.l2{
+  
+  border-radius: 4%;
+  border: 1px solid black;
+}
+.lb3{
+  flex: 0.5;
+  display: flex;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+.l1-2{
+  flex: 1;
+}
+.right{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin: 5px;
+}
+.rt{
+  flex: 1;
+display: flex;
+flex-direction: column;
+border-radius: 4%;
+border: 1px solid black;
+}
+
+.rt1{
+  flex: 0.5;
+}
+.rt2{
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+}
+.r1{
+  
+  border-radius: 4%;
+  border: 1px solid black;
+}
+.rt3{
+  flex: 0.5;
+  display: flex;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+.r1-1{
+  flex: 1;
+}
+
+.rb{
+  flex: 1;
+ display: flex;
+ flex-direction: column;
+ border-radius: 4%;
+ border: 1px solid black;
+}
+.rb1{
+  flex: 0.5;
+}
+.rb2{
+  flex: 1;
+  display: flex;
+}
+.r2{
+  
+  border-radius: 4%;
+  border: 1px solid black;
+}
+.rb3{
+  flex: 0.5;
+  display: flex;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+.r1-2{
+  flex: 1;
+}
+
+.l1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  
+}
+.r1 img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.l2 img{
+ width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+.r2 img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+
+.l1, .r1, .l2, .r2 {
+  flex: 1;
+  margin: 4px;
+}
+.lt1, .lb1, .rt1, .rb1{
+   text-align: left;
+   margin: 4px;
+}
+
+.l1-1, .l1-2, .r1-1, .r1-2{
+  font-size: 15px;
+}
+
+.lt1, .lb1{
+  font-size: 20px;
+  font-weight: bold;
+  align-content: center;
+  padding: 5px;
+}
+.rt1, .rb1{
+  font-size: 20px;
+  font-weight: bold;
+  align-content: center;
+  padding: 5px;
+}

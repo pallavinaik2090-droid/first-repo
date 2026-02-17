@@ -1,0 +1,111 @@
+*{
+    div{
+        border: 2px solid black;
+    }
+}
+.main{
+    max-width: 700px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    gap: 20px;
+    border: none;
+
+}
+.top{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    border: none;
+    padding: 10px;
+    .left{
+        flex: 1;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        padding: 50px;
+        border-radius: 25px;
+    .box1{
+        flex: 1;
+        border-radius: 10px;
+    }
+    .box2{
+        flex: 1;
+        border-radius: 10px;
+    }
+    .box3{
+        flex: 1;
+        border-radius: 10px;
+    }
+    }
+    .right{
+        flex: 1;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        padding: 50px;
+        border-radius: 25px;
+    .box4{
+        flex: 1;
+        border-radius: 10px;
+    }
+    .box5{
+        flex: 1;
+        border-radius: 10px;
+    }
+    .box6{
+        flex: 1;
+        border-radius: 10px;
+    }
+    }
+}
+.bottom{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    border: none;
+    .left1{
+        flex: 1;
+        display: flex;
+        flex-direction: row;
+         gap: 20px;
+        padding: 50px;
+        border-radius: 25px;
+    .box7{
+        flex: 1;
+        border-radius: 10px;
+    }
+    .box8{
+        flex: 1;
+        border-radius: 10px;
+    }
+    .box9{
+        flex: 1;
+        border-radius: 10px;
+    }
+    }
+    .right1{
+        flex: 1;
+        display: flex;
+        flex-direction: row;
+         gap: 20px;
+        padding: 50px;
+        border-radius: 25px;
+    .box10{
+        flex: 1;
+        border-radius: 10px;
+    }
+    .box11{
+        flex: 1;
+        border-radius: 10px;
+    }
+    .box12{
+        flex: 1;
+        border-radius: 10px;
+    }
+    }
+}
